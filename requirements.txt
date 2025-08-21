@@ -1,5 +1,8 @@
+  streamlit
 numpy
 pandas
-seaborn
 matplotlib
-streamlit
+seaborn
+plotly
+scikit-learn
+scipy
